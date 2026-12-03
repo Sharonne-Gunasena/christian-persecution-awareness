@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:45:50.329Z",
+  "updated": "2026-12-03T07:34:12.537Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -20,6 +20,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Anglican and Catholic bishops call for action after ‘abhorrent’ West Bank church attacks",
+      "link": "https://www.christiantoday.com/news/anglican-and-catholic-bishops-call-for-action-after-abhorrent-west-bank-church-attacks",
+      "date": "2026-12-02T16:17:00.000Z",
+      "source": "Christian Today"
+    },
+    {
+      "title": "Father and priest sentenced to death over murder of girl with albinism in Tanzania",
+      "link": "https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T09:59:50.000Z",
+      "source": "BBC News"
+    },
     {
       "title": "Attacks on West Bank churches condemned",
       "link": "https://www.christiantoday.com/news/attacks-on-west-bank-churches-condemned",
@@ -246,12 +258,6 @@
       "title": "8 killed in attack on church in Jordan",
       "link": "https://www.christiantoday.com/news/8-killed-in-attack-on-church-in-jordan",
       "date": "2026-10-24T11:59:00.000Z",
-      "source": "Christian Today"
-    },
-    {
-      "title": "'Heinous' attack by Israeli settlers on Christian village denounced",
-      "link": "https://www.christiantoday.com/news/heinous-attack-by-israeli-settlers-on-christian-village-denounced",
-      "date": "2026-10-24T08:29:00.000Z",
       "source": "Christian Today"
     }
   ]

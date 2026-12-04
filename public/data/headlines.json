@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:34:12.537Z",
+  "updated": "2026-12-04T07:58:49.275Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -20,6 +20,12 @@
     }
   ],
   "items": [
+    {
+      "title": "UK government condemns attacks on West Bank churches",
+      "link": "https://www.christiantoday.com/news/uk-government-condemns-attacks-on-west-bank-churches",
+      "date": "2026-12-03T09:57:00.000Z",
+      "source": "Christian Today"
+    },
     {
       "title": "Anglican and Catholic bishops call for action after ‘abhorrent’ West Bank church attacks",
       "link": "https://www.christiantoday.com/news/anglican-and-catholic-bishops-call-for-action-after-abhorrent-west-bank-church-attacks",
@@ -252,12 +258,6 @@
       "title": "Christian widows in Nigeria hold fast to faith as they rebuild lives after violence",
       "link": "https://www.christiantoday.com/news/christian-widows-in-nigeria-hold-fast-to-faith-as-they-rebuild-lives-after-violence",
       "date": "2026-10-24T14:08:00.000Z",
-      "source": "Christian Today"
-    },
-    {
-      "title": "8 killed in attack on church in Jordan",
-      "link": "https://www.christiantoday.com/news/8-killed-in-attack-on-church-in-jordan",
-      "date": "2026-10-24T11:59:00.000Z",
       "source": "Christian Today"
     }
   ]

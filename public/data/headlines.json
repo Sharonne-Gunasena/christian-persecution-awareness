@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:08:42.273Z",
+  "updated": "2026-12-08T18:37:24.994Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -20,6 +20,12 @@
     }
   ],
   "items": [
+    {
+      "title": "North Korean Christians face persecution from childhood, new report reveals",
+      "link": "https://www.christiantoday.com/news/north-korean-christians-face-persecution-from-childhood-new-report-reveals",
+      "date": "2026-12-08T07:32:00.000Z",
+      "source": "Christian Today"
+    },
     {
       "title": "UK government condemns attacks on West Bank churches",
       "link": "https://www.christiantoday.com/news/uk-government-condemns-attacks-on-west-bank-churches",
@@ -252,12 +258,6 @@
       "title": "Yemen is key funding hub for Islamic State attacks on Christians - report",
       "link": "https://www.christiantoday.com/news/yemen-is-key-funding-hub-for-islamic-state-attacks-on-christians-report",
       "date": "2026-10-25T08:19:00.000Z",
-      "source": "Christian Today"
-    },
-    {
-      "title": "Christian widows in Nigeria hold fast to faith as they rebuild lives after violence",
-      "link": "https://www.christiantoday.com/news/christian-widows-in-nigeria-hold-fast-to-faith-as-they-rebuild-lives-after-violence",
-      "date": "2026-10-24T14:08:00.000Z",
       "source": "Christian Today"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:37:24.994Z",
+  "updated": "2026-12-09T11:32:49.426Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -20,6 +20,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Adding RE to national curriculum could \"kill off\" Christian influence",
+      "link": "https://www.christiantoday.com/news/adding-re-to-national-curriculum-could-kill-off-christian-influence",
+      "date": "2026-12-09T07:23:00.000Z",
+      "source": "Christian Today"
+    },
     {
       "title": "North Korean Christians face persecution from childhood, new report reveals",
       "link": "https://www.christiantoday.com/news/north-korean-christians-face-persecution-from-childhood-new-report-reveals",
@@ -252,12 +258,6 @@
       "title": "Three arrests after deadly Jordan church attack",
       "link": "https://www.christiantoday.com/news/three-arrests-after-deadly-jordan-church-attack",
       "date": "2026-10-26T07:24:00.000Z",
-      "source": "Christian Today"
-    },
-    {
-      "title": "Yemen is key funding hub for Islamic State attacks on Christians - report",
-      "link": "https://www.christiantoday.com/news/yemen-is-key-funding-hub-for-islamic-state-attacks-on-christians-report",
-      "date": "2026-10-25T08:19:00.000Z",
       "source": "Christian Today"
     }
   ]

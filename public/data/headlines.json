@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:32:49.426Z",
+  "updated": "2026-12-10T03:11:51.354Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -21,7 +21,13 @@
   ],
   "items": [
     {
-      "title": "Adding RE to national curriculum could \"kill off\" Christian influence",
+      "title": "Fiji’s prime minister asks churches to help tackle drug abuse and domestic violence",
+      "link": "https://www.christiantoday.com/news/fijis-prime-minister-asks-churches-to-help-tackle-drug-abuse-and-domestic-violence",
+      "date": "2026-12-09T11:46:00.000Z",
+      "source": "Christian Today"
+    },
+    {
+      "title": "Adding RE to national curriculum could 'kill off' Christian influence",
       "link": "https://www.christiantoday.com/news/adding-re-to-national-curriculum-could-kill-off-christian-influence",
       "date": "2026-12-09T07:23:00.000Z",
       "source": "Christian Today"
@@ -253,12 +259,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm4g17qq8wz4o?at_medium=RSS&at_campaign=rss",
       "date": "2026-10-26T11:01:16.000Z",
       "source": "BBC News"
-    },
-    {
-      "title": "Three arrests after deadly Jordan church attack",
-      "link": "https://www.christiantoday.com/news/three-arrests-after-deadly-jordan-church-attack",
-      "date": "2026-10-26T07:24:00.000Z",
-      "source": "Christian Today"
     }
   ]
 }

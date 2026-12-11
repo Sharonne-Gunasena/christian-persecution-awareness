@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:54:42.161Z",
+  "updated": "2026-12-11T15:14:51.064Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -20,6 +20,12 @@
     }
   ],
   "items": [
+    {
+      "title": "European parliamentary group calls for tougher measures against anti-Christian persecution",
+      "link": "https://www.christiantoday.com/news/european-parliamentary-group-calls-for-tougher-measures-against-anti-christian-persecution",
+      "date": "2026-12-11T07:25:00.000Z",
+      "source": "Christian Today"
+    },
     {
       "title": "Fiji’s prime minister asks churches to help tackle drug abuse and domestic violence",
       "link": "https://www.christiantoday.com/news/fijis-prime-minister-asks-churches-to-help-tackle-drug-abuse-and-domestic-violence",
@@ -253,12 +259,6 @@
       "link": "https://persecution.org/2026/10/27/christians-rendered-homeless-in-chhattisgarhs-tribal-belt/",
       "date": "2026-10-27T00:00:00.000Z",
       "source": "International Christian Concern"
-    },
-    {
-      "title": "Jordan arrests three men suspected of deadly church attack after shootout",
-      "link": "https://www.bbc.co.uk/news/articles/cm4g17qq8wz4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-10-26T11:01:16.000Z",
-      "source": "BBC News"
     }
   ]
 }

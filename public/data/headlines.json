@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:14:51.064Z",
+  "updated": "2026-12-12T09:40:51.220Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -20,6 +20,12 @@
     }
   ],
   "items": [
+    {
+      "title": "At least 20 Christians killed in Sudan drone strike as Christian leaders appeal for prayer",
+      "link": "https://www.christiantoday.com/news/at-least-20-christians-killed-in-sudan-drone-strike-as-christian-leaders-appeal-for-prayer",
+      "date": "2026-12-12T07:33:00.000Z",
+      "source": "Christian Today"
+    },
     {
       "title": "European parliamentary group calls for tougher measures against anti-Christian persecution",
       "link": "https://www.christiantoday.com/news/european-parliamentary-group-calls-for-tougher-measures-against-anti-christian-persecution",
@@ -253,12 +259,6 @@
       "link": "https://morningstarnews.org/2026/10/authorities-in-egypt-hold-christian-incommunidado/",
       "date": "2026-10-27T00:00:00.000Z",
       "source": "Morning Star News"
-    },
-    {
-      "title": "Christians Rendered Homeless in Chhattisgarh’s Tribal Belt",
-      "link": "https://persecution.org/2026/10/27/christians-rendered-homeless-in-chhattisgarhs-tribal-belt/",
-      "date": "2026-10-27T00:00:00.000Z",
-      "source": "International Christian Concern"
     }
   ]
 }

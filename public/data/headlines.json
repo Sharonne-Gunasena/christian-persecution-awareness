@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:45:49.700Z",
+  "updated": "2026-12-14T14:17:23.163Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -20,6 +20,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Chinese pastor imprisoned over 'illegal business operations'",
+      "link": "https://www.christiantoday.com/news/chinese-pastor-imprisoned-over-illegal-business-operations",
+      "date": "2026-12-14T13:40:00.000Z",
+      "source": "Christian Today"
+    },
+    {
+      "title": "UK government faces parliamentary pressure over killing of Nigerian Christians",
+      "link": "https://www.christiantoday.com/news/uk-government-faces-parliamentary-pressure-over-killing-of-nigerian-christians",
+      "date": "2026-12-14T11:42:00.000Z",
+      "source": "Christian Today"
+    },
     {
       "title": "Nigeria turns to US for help with endemic violence against Christians",
       "link": "https://www.christiantoday.com/news/nigeria-turns-to-us-for-help-with-endemic-violence-against-christians",
@@ -247,18 +259,6 @@
       "link": "https://www.christiantoday.com/news/petition-against-anti-christian-violence-in-africa-aims-for-a-million-signatures",
       "date": "2026-10-28T09:02:00.000Z",
       "source": "Christian Today"
-    },
-    {
-      "title": "Arrest of Christians in Egypt over TikTok comedy video condemned",
-      "link": "https://www.christiantoday.com/news/arrest-of-christians-in-egypt-over-tiktok-comedy-video-condemned",
-      "date": "2026-10-27T09:02:00.000Z",
-      "source": "Christian Today"
-    },
-    {
-      "title": "Jordan carries out deadly strike in Syria in retaliation for church attack",
-      "link": "https://www.bbc.co.uk/news/articles/cq8ezg6dy6xlo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-10-27T02:40:17.000Z",
-      "source": "BBC News"
     }
   ]
 }

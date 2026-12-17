@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:58:35.402Z",
+  "updated": "2026-12-17T13:14:50.988Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -20,6 +20,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Nigeria faces calls to prevent further attacks on Christians over Christmas",
+      "link": "https://www.christiantoday.com/news/nigeria-faces-calls-to-prevent-further-attacks-on-christians-over-christmas",
+      "date": "2026-12-17T07:04:00.000Z",
+      "source": "Christian Today"
+    },
     {
       "title": "Chinese pastor imprisoned over 'illegal business operations'",
       "link": "https://www.christiantoday.com/news/chinese-pastor-imprisoned-over-illegal-business-operations",
@@ -252,12 +258,6 @@
       "title": "Jordan carries out retaliatory strikes in Syria after deadly church attack",
       "link": "https://www.christiantoday.com/news/jordan-carries-out-retaliatory-strikes-in-syria-after-deadly-church-attack",
       "date": "2026-10-28T09:46:00.000Z",
-      "source": "Christian Today"
-    },
-    {
-      "title": "Petition against anti-Christian violence in Africa aims for a million signatures",
-      "link": "https://www.christiantoday.com/news/petition-against-anti-christian-violence-in-africa-aims-for-a-million-signatures",
-      "date": "2026-10-28T09:02:00.000Z",
       "source": "Christian Today"
     }
   ]

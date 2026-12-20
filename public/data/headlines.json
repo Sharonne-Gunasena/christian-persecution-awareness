@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-20T05:10:20.274Z",
+  "updated": "2026-12-20T12:26:56.299Z",
   "sources": [
-    {
-      "name": "Christian Today",
-      "termsUrl": "https://www.christiantoday.com/rss-feeds"
-    },
     {
       "name": "BBC News",
       "termsUrl": "https://www.bbc.co.uk/news/10628494"
+    },
+    {
+      "name": "Christian Today",
+      "termsUrl": "https://www.christiantoday.com/rss-feeds"
     },
     {
       "name": "Morning Star News"
@@ -20,6 +20,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Jordan executes three men over deadly church shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T11:32:25.000Z",
+      "source": "BBC News"
+    },
     {
       "title": "Nigeria faces calls to prevent further attacks on Christians over Christmas",
       "link": "https://www.christiantoday.com/news/nigeria-faces-calls-to-prevent-further-attacks-on-christians-over-christmas",
@@ -252,12 +258,6 @@
       "title": "More than 60 killed in attacks on Ethiopian Christians, Orthodox Church says",
       "link": "https://www.christiantoday.com/news/more-than-60-killed-in-attacks-on-ethiopian-christians-orthodox-church-says",
       "date": "2026-10-28T11:05:00.000Z",
-      "source": "Christian Today"
-    },
-    {
-      "title": "Jordan carries out retaliatory strikes in Syria after deadly church attack",
-      "link": "https://www.christiantoday.com/news/jordan-carries-out-retaliatory-strikes-in-syria-after-deadly-church-attack",
-      "date": "2026-10-28T09:46:00.000Z",
       "source": "Christian Today"
     }
   ]

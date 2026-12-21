@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-21T05:46:54.931Z",
+  "updated": "2026-12-21T15:34:02.690Z",
   "sources": [
-    {
-      "name": "BBC News",
-      "termsUrl": "https://www.bbc.co.uk/news/10628494"
-    },
     {
       "name": "Christian Today",
       "termsUrl": "https://www.christiantoday.com/rss-feeds"
+    },
+    {
+      "name": "BBC News",
+      "termsUrl": "https://www.bbc.co.uk/news/10628494"
     },
     {
       "name": "Morning Star News"
@@ -20,6 +20,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Jordan executes three over Greek Orthodox Church attack",
+      "link": "https://www.christiantoday.com/news/jordan-executes-three-over-greek-orthodox-church-attack",
+      "date": "2026-12-21T08:52:00.000Z",
+      "source": "Christian Today"
+    },
     {
       "title": "Jordan executes three men over deadly church shooting",
       "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
@@ -252,12 +258,6 @@
       "title": "Violence and persecution driving global Christian exodus, report warns",
       "link": "https://www.christiantoday.com/news/violence-and-persecution-driving-global-christian-exodus-report-warns",
       "date": "2026-10-28T11:42:00.000Z",
-      "source": "Christian Today"
-    },
-    {
-      "title": "More than 60 killed in attacks on Ethiopian Christians, Orthodox Church says",
-      "link": "https://www.christiantoday.com/news/more-than-60-killed-in-attacks-on-ethiopian-christians-orthodox-church-says",
-      "date": "2026-10-28T11:05:00.000Z",
       "source": "Christian Today"
     }
   ]

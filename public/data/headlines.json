@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:07:58.805Z",
+  "updated": "2026-12-23T13:55:16.501Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -20,6 +20,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Islamic State militants deliberately targeting Christians in Mozambique",
+      "link": "https://www.christiantoday.com/news/islamic-state-militants-deliberately-targeting-christians-in-mozambique",
+      "date": "2026-12-23T12:59:00.000Z",
+      "source": "Christian Today"
+    },
     {
       "title": "Jordan executes three over Greek Orthodox Church attack",
       "link": "https://www.christiantoday.com/news/jordan-executes-three-over-greek-orthodox-church-attack",
@@ -253,12 +259,6 @@
       "link": "https://www.barnabasaid.org/gb/news/christian-families-assaulted-by-extremists-in-west-bengal-india/",
       "date": "2026-10-30T00:00:00.000Z",
       "source": "Barnabas Aid"
-    },
-    {
-      "title": "Violence and persecution driving global Christian exodus, report warns",
-      "link": "https://www.christiantoday.com/news/violence-and-persecution-driving-global-christian-exodus-report-warns",
-      "date": "2026-10-28T11:42:00.000Z",
-      "source": "Christian Today"
     }
   ]
 }

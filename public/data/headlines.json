@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:33:52.478Z",
+  "updated": "2026-12-29T07:15:39.086Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -8,15 +8,6 @@
     {
       "name": "BBC News",
       "termsUrl": "https://www.bbc.co.uk/news/10628494"
-    },
-    {
-      "name": "Morning Star News"
-    },
-    {
-      "name": "International Christian Concern"
-    },
-    {
-      "name": "Barnabas Aid"
     }
   ],
   "items": [
@@ -235,30 +226,6 @@
       "link": "https://www.christiantoday.com/news/minorities-afraid-to-stand-up-for-rights-in-pakistan-says-brother-of-murdered-christian-minister",
       "date": "2026-10-31T08:43:00.000Z",
       "source": "Christian Today"
-    },
-    {
-      "title": "Christians in India Lose Ancestral Home for Faith in Christ",
-      "link": "https://morningstarnews.org/2026/10/christians-in-india-lose-ancestral-home-for-faith-in-christ/",
-      "date": "2026-10-30T00:00:00.000Z",
-      "source": "Morning Star News"
-    },
-    {
-      "title": "Suspected Boko Haram Militants Threaten to Kill Pastor’s Wife, Sell Daughter",
-      "link": "https://persecution.org/2026/10/30/suspected-boko-haram-militants-threaten-to-kill-pastors-wife-sell-daughter/",
-      "date": "2026-10-30T00:00:00.000Z",
-      "source": "International Christian Concern"
-    },
-    {
-      "title": "Nigerian Christian woman sentenced to 14 years for sharing her faith",
-      "link": "https://www.barnabasaid.org/gb/news/nigerian-christian-woman-sentenced-to-14-years-for-sharing-her-faith/",
-      "date": "2026-10-30T00:00:00.000Z",
-      "source": "Barnabas Aid"
-    },
-    {
-      "title": "Christian families assaulted by extremists in West Bengal, India",
-      "link": "https://www.barnabasaid.org/gb/news/christian-families-assaulted-by-extremists-in-west-bengal-india/",
-      "date": "2026-10-30T00:00:00.000Z",
-      "source": "Barnabas Aid"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:33:22.662Z",
+  "updated": "2026-12-31T19:54:56.760Z",
   "sources": [
     {
       "name": "Christian Today",
@@ -11,6 +11,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Archbishop of Canterbury urges Christians to stand in solidarity with persecuted believers",
+      "link": "https://www.christiantoday.com/news/archbishop-of-canterbury-urges-christians-to-stand-in-solidarity-with-persecuted-believers",
+      "date": "2026-12-31T10:42:00.000Z",
+      "source": "Christian Today"
+    },
     {
       "title": "Islamic State militants deliberately targeting Christians in Mozambique",
       "link": "https://www.christiantoday.com/news/islamic-state-militants-deliberately-targeting-christians-in-mozambique",
@@ -213,12 +219,6 @@
       "title": "Displaced Lebanese Christians see hope of homecoming as olive harvest approaches",
       "link": "https://www.christiantoday.com/news/displaced-lebanese-christians-see-hope-of-homecoming-as-olive-harvest-approaches",
       "date": "2026-11-02T09:03:00.000Z",
-      "source": "Christian Today"
-    },
-    {
-      "title": "‘Light in the Darkest Places’: UK churches urged to pray for persecuted Christians this November",
-      "link": "https://www.christiantoday.com/news/light-in-the-darkest-places-uk-churches-urged-to-pray-for-persecuted-christians-this-november",
-      "date": "2026-11-01T07:23:00.000Z",
       "source": "Christian Today"
     }
   ]
